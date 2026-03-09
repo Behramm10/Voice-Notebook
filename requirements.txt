@@ -1,0 +1,12 @@
+# Voice Notebook — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core transcription engine (CTranslate2 reimplementation of Whisper, ~4x faster)
+faster-whisper
+
+# Web framework and ASGI server
+fastapi
+uvicorn[standard]
+
+# Required for FastAPI to accept multipart/form-data file uploads
+python-multipart
